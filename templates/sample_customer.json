@@ -1,0 +1,13 @@
+{
+  "customer": {
+    "name": "SunChaser Travel",
+    "products": ["Flight bookings", "Hotel packages", "Vacation bundles", "Travel insurance"],
+    "audience": "Millennials and families looking for affordable vacation packages",
+    "voice": "Friendly, adventurous, and trustworthy",
+    "goals": ["Increase ROAS to 5x", "Reduce CPA by 20%", "Grow email list to 50k subscribers"],
+    "budget": 15000,
+    "channels": ["Google Search", "Meta Ads", "Email", "SEO"],
+    "website": "https://sunchaser.example.com"
+  },
+  "industry": "travel"
+}

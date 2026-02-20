@@ -36,3 +36,6 @@ reports/
 
 # Logs
 *.log
+
+# Employee runtime data
+data/employees/
