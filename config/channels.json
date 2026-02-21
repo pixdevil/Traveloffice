@@ -1,0 +1,68 @@
+{
+  "channels": [
+    {
+      "name": "Google Search",
+      "type": "paid_search",
+      "objectives": ["conversions", "revenue"],
+      "kpis": ["ROAS", "CPA", "CTR", "Quality Score"],
+      "budget_share_recommendation": "30-40%",
+      "travel_notes": "High intent — users actively searching for travel. Best for bottom-funnel conversions."
+    },
+    {
+      "name": "Google Display",
+      "type": "display",
+      "objectives": ["awareness", "remarketing"],
+      "kpis": ["CPM", "CTR", "View-through conversions"],
+      "budget_share_recommendation": "10-15%",
+      "travel_notes": "Good for remarketing to site visitors. Use vivid destination imagery."
+    },
+    {
+      "name": "Google Performance Max",
+      "type": "automated",
+      "objectives": ["conversions", "revenue"],
+      "kpis": ["ROAS", "CPA", "Conversion value"],
+      "budget_share_recommendation": "15-20%",
+      "travel_notes": "Combines Search, Display, YouTube, Gmail. Feed quality is critical."
+    },
+    {
+      "name": "Meta Ads",
+      "type": "paid_social",
+      "objectives": ["awareness", "consideration", "conversions"],
+      "kpis": ["CPA", "ROAS", "CTR", "Frequency"],
+      "budget_share_recommendation": "20-30%",
+      "travel_notes": "Strong for inspiration-phase targeting. Lookalike audiences from past bookers work well."
+    },
+    {
+      "name": "Email Marketing",
+      "type": "owned",
+      "objectives": ["retention", "repeat_purchase", "nurture"],
+      "kpis": ["Open rate", "Click rate", "Revenue per email", "Unsubscribe rate"],
+      "budget_share_recommendation": "5-10%",
+      "travel_notes": "Highest ROI channel. Segmentation by travel interest and booking history is key."
+    },
+    {
+      "name": "SEO",
+      "type": "organic",
+      "objectives": ["traffic", "authority", "long_term_growth"],
+      "kpis": ["Organic traffic", "Keyword rankings", "Domain authority", "Backlinks"],
+      "budget_share_recommendation": "10-15%",
+      "travel_notes": "Long-term play. Destination guides and comparison content drive consistent traffic."
+    }
+  ],
+  "seasonality": {
+    "peak_seasons": [
+      {"period": "Jun-Aug", "name": "Summer Travel", "budget_multiplier": 1.3},
+      {"period": "Dec-Jan", "name": "Holiday/New Year", "budget_multiplier": 1.2},
+      {"period": "Mar-Apr", "name": "Spring Break", "budget_multiplier": 1.15}
+    ],
+    "off_peak": [
+      {"period": "Sep-Nov", "name": "Fall Shoulder", "budget_multiplier": 0.85},
+      {"period": "Feb", "name": "Valentine's/Low Season", "budget_multiplier": 0.9}
+    ],
+    "booking_windows": {
+      "flights": "Book 2-3 months ahead for best prices",
+      "hotels": "1-3 months ahead, longer for peak season",
+      "packages": "3-6 months ahead for holiday periods"
+    }
+  }
+}

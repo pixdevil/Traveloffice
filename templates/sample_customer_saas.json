@@ -1,0 +1,13 @@
+{
+  "customer": {
+    "name": "FlowMetrics",
+    "products": ["Analytics dashboard", "Reporting API", "Data pipeline tool"],
+    "audience": "Marketing managers and data teams at mid-market companies (100-1000 employees)",
+    "voice": "Data-driven, clear, and empowering",
+    "goals": ["Generate 200 qualified demos/month", "Reduce CAC below $150", "Grow MRR 15% month-over-month"],
+    "budget": 25000,
+    "channels": ["Google Search", "LinkedIn Ads", "Email", "Content/SEO"],
+    "website": "https://flowmetrics.example.com"
+  },
+  "industry": "saas"
+}
